@@ -3,7 +3,7 @@ public abstract class B extends A{
 	@Override
 	public void test1()
 	{
-		System.out.println("B -- Test1");
+		System.out.println("B -- WriteToFile");
 	}
 	public void test2()
 	{
